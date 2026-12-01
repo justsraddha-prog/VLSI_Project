@@ -11,3 +11,4 @@
 *.str
 **/*.runs/*/*
 !**/*.runs/*/*.rpt
+!**/*.runs/impl_1/*.bit
