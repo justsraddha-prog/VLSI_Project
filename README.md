@@ -1,6 +1,6 @@
 # VLSI Course Project – Asmitha Sraddha (2025102045)
 
-Registered 4 bit CLA adder and SIMD reconfigurable 8 bit adder (180 nm, VDD = 1.8 V).
+Registered 4 bit CLA adder and SIMD reconfigurable 8 bit adder (180 nm).
 
 ## Folders
 - `magic layouts/` – Magic layouts (.mag) + SCN6M_DEEP.09.tech27
