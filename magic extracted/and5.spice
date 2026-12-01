@@ -1,0 +1,70 @@
+* NGSPICE file created from and5.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt and5 A B C D E OUT VDD GND
+M1000 a_n20_n7# C VDD VDD pfet w=1.8u l=0.18u
++  ad=0.81p pd=2.7u as=0.81p ps=2.7u
+M1001 a_n20_n101# E GND Gnd nfet w=4.5u l=0.18u
++  ad=2.025p pd=5.4u as=2.025p ps=9.9u
+M1002 OUT a_n20_n7# GND Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=2.7u
+M1003 OUT a_n20_n7# VDD VDD pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0.81p ps=4.5u
+M1004 a_n20_n7# E VDD VDD pfet w=1.8u l=0.18u
++  ad=0.81p pd=2.7u as=0.81p ps=4.5u
+M1005 a_n8_n101# D a_n20_n101# Gnd nfet w=4.5u l=0.18u
++  ad=2.025p pd=5.4u as=2.025p ps=5.4u
+M1006 a_16_n101# B a_4_n101# Gnd nfet w=4.5u l=0.18u
++  ad=2.025p pd=5.4u as=2.025p ps=5.4u
+M1007 VDD B a_n20_n7# VDD pfet w=1.8u l=0.18u
++  ad=0.81p pd=2.7u as=0.81p ps=2.7u
+M1008 a_4_n101# C a_n8_n101# Gnd nfet w=4.5u l=0.18u
++  ad=2.025p pd=5.4u as=2.025p ps=5.4u
+M1009 a_n20_n7# A a_16_n101# Gnd nfet w=4.5u l=0.18u
++  ad=2.025p pd=9.9u as=2.025p ps=5.4u
+M1010 a_n20_n7# A VDD VDD pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0.81p ps=2.7u
+M1011 VDD D a_n20_n7# VDD pfet w=1.8u l=0.18u
++  ad=0.81p pd=2.7u as=0.81p ps=2.7u
+C0 GND a_4_n101# 0
+C1 GND B 0
+C2 GND a_n20_n101# 0.00153f
+C3 a_16_n101# GND 0
+C4 D B 0.00736f
+C5 a_n20_n7# A 0.07708f
+C6 C a_n20_n7# 0.01054f
+C7 a_n20_n7# VDD 1.33085f
+C8 a_n20_n7# E 0.03274f
+C9 C A 0.00776f
+C10 VDD A 0.02253f
+C11 OUT a_n20_n7# 0.06274f
+C12 C VDD 0.02253f
+C13 a_n20_n7# GND 0.06402f
+C14 a_n8_n101# A 0
+C15 a_n20_n7# D 0.08537f
+C16 E A 0.00776f
+C17 C E 0.00728f
+C18 E VDD 0.02309f
+C19 a_n20_n7# B 0.01054f
+C20 GND A 0.05598f
+C21 C GND 0
+C22 a_n20_n7# a_16_n101# 0.00142f
+C23 OUT VDD 0.24423f
+C24 D A 0.00776f
+C25 C D 0.34229f
+C26 a_n8_n101# GND 0
+C27 A a_4_n101# 0
+C28 D VDD 0.02253f
+C29 A B 0.51108f
+C30 E GND 0.00598f
+C31 A a_n20_n101# 0
+C32 C B 0.50732f
+C33 a_16_n101# A 0
+C34 VDD B 0.02253f
+C35 OUT GND 0.13071f
+C36 D E 0.17734f
+C37 D GND 0
+C38 E B 0.00736f
+.ends
+

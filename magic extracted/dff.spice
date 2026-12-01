@@ -1,0 +1,61 @@
+* NGSPICE file created from dff.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt dff GND VDD CLK D Q
+M1000 a_n231_n100# a_n273_n137# a_n237_n137# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.243p ps=1.44u
+M1001 a_n231_n100# CLK VDD VDD pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0.81p ps=4.5u
+M1002 Q a_n187_n100# GND Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=2.7u
+M1003 a_n187_n100# a_n231_n100# VDD VDD pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0.81p ps=4.5u
+M1004 a_n187_n100# CLK a_n193_n137# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.243p ps=1.44u
+M1005 a_n273_n137# CLK a_n269_n100# VDD pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0.486p ps=2.34u
+M1006 Q a_n187_n100# VDD VDD pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0.81p ps=4.5u
+M1007 a_n193_n137# a_n231_n100# GND Gnd nfet w=0.9u l=0.18u
++  ad=0.243p pd=1.44u as=0.405p ps=2.7u
+M1008 a_n269_n100# D VDD VDD pfet w=1.8u l=0.18u
++  ad=0.486p pd=2.34u as=0.81p ps=4.5u
+M1009 a_n273_n137# D GND Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=2.7u
+M1010 a_n237_n137# CLK GND Gnd nfet w=0.9u l=0.18u
++  ad=0.243p pd=1.44u as=0.405p ps=2.7u
+C0 a_n237_n137# GND 0.13623f
+C1 VDD a_n273_n137# 0.0578f
+C2 a_n187_n100# a_n193_n137# 0.10321f
+C3 CLK a_n187_n100# 0.21232f
+C4 a_n269_n100# a_n273_n137# 0.20642f
+C5 VDD a_n231_n100# 0.36613f
+C6 CLK D 0.16708f
+C7 a_n237_n137# CLK 0
+C8 VDD a_n269_n100# 0.23477f
+C9 a_n273_n137# D 0
+C10 a_n187_n100# a_n231_n100# 0.00162f
+C11 a_n237_n137# a_n273_n137# 0
+C12 a_n193_n137# GND 0.13623f
+C13 a_n187_n100# VDD 0.366f
+C14 CLK GND 0.14821f
+C15 VDD Q 0.2429f
+C16 a_n273_n137# GND 0.23599f
+C17 a_n237_n137# a_n231_n100# 0.10321f
+C18 VDD D 0.02214f
+C19 a_n187_n100# Q 0.0783f
+C20 a_n269_n100# D 0.00162f
+C21 CLK a_n193_n137# 0
+C22 a_n231_n100# GND 0.18189f
+C23 CLK a_n273_n137# 0.41645f
+C24 a_n187_n100# GND 0.12607f
+C25 Q GND 0.13622f
+C26 a_n231_n100# a_n193_n137# 0
+C27 CLK a_n231_n100# 0.04694f
+C28 CLK VDD 0.04158f
+C29 GND D 0.00234f
+C30 CLK a_n269_n100# 0.00162f
+C31 a_n231_n100# a_n273_n137# 0.22748f
+.ends
+

@@ -1,0 +1,43 @@
+* NGSPICE file created from or3.ext - technology: scmos
+
+.global Vdd Gnd 
+
+.subckt or3 A B C OUT VDD GND
+M1000 OUT a_n9_n69# VDD VDD pfet w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0.81p ps=4.5u
+M1001 OUT a_n9_n69# GND Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=2.7u
+M1002 a_n9_n69# C GND Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=1.8u as=0.405p ps=2.7u
+M1003 a_n9_n69# A GND Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=1.8u
+M1004 GND B a_n9_n69# Gnd nfet w=0.9u l=0.18u
++  ad=0.405p pd=1.8u as=0.405p ps=1.8u
+M1005 a_n9_n23# C VDD VDD pfet w=5.4u l=0.18u
++  ad=2.43p pd=6.3u as=2.43p ps=11.7u
+M1006 a_n9_n69# A a_3_n23# VDD pfet w=5.4u l=0.18u
++  ad=2.43p pd=11.7u as=2.43p ps=6.3u
+M1007 a_3_n23# B a_n9_n23# VDD pfet w=5.4u l=0.18u
++  ad=2.43p pd=6.3u as=2.43p ps=6.3u
+C0 A GND 0.00278f
+C1 VDD B 0.01991f
+C2 VDD a_n9_n69# 0.03598f
+C3 VDD OUT 0.21676f
+C4 GND B 0.00278f
+C5 VDD a_3_n23# 0
+C6 GND a_n9_n69# 0.55495f
+C7 A B 0.34229f
+C8 A a_n9_n69# 0.36595f
+C9 OUT GND 0.13071f
+C10 a_n9_n69# B 0.00958f
+C11 VDD C 0.0264f
+C12 VDD a_n9_n23# 0.00184f
+C13 OUT a_n9_n69# 0.06274f
+C14 a_3_n23# a_n9_n69# 0.0017f
+C15 C GND 0.00242f
+C16 A C 0.00768f
+C17 C B 0.17734f
+C18 VDD A 0.01991f
+C19 C a_n9_n69# 0.00335f
+.ends
+

@@ -1,0 +1,13 @@
+# Vivado generated files
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.Xil/
+.Xil/
+*.jou
+*.log
+*.backup.*
+*.str
+**/*.runs/*/*
+!**/*.runs/*/*.rpt
